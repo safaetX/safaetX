@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi there, I'm Safaet
 
-<!--
-**safaetX/safaetX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Final Year CSE Student
+ Based in Bangladesh
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  About Me
+
+*  Currently working on: Machine Learning & Backend Projects
+*  Learning: ML, System Design & Problem Solving
+*  Mindset: Consistency over motivation
+
+---
+
+##  Tech Stack
+
+* **Languages:** C, C++, Python, C#
+* **Web:** HTML, CSS, JavaScript
+* **Tools & Tech:** Git, FastAPI (learning)
+* **Concepts:** Data Structures & Algorithms, OOP
+
+---
+
+##  Projects
+
+*  ML-based Game Prediction (Thesis work - ongoing)
+*  Full Stack Web App (learning phase)
+
+---
+
+##  Connect with Me
+
+*  Email: unisafayet@gmail.com
+*  LinkedIn: https://www.linkedin.com/in/md-safaet-525085238/
+
+---
+
+ *“Building step by step, no shortcuts.”*
